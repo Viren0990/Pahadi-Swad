@@ -16,8 +16,8 @@ export const Navbar = () => {
     { href: "/", label: "Home" },
     { href: "/explore", label: "Explore" },
     { href: "/contact", label: "Contact Us"},
-    { href: "/about", label: "About"},
-    { href: "/tool", label: "Tool"},
+    { href: "/about"; label: "About"},
+    { href: "/tool"; label: "Tool"},
   ];
 
   // Animation variants
